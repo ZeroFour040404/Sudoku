@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-compatible" content="IE=edge">
+    <title>Sudoku</title>
+    <link rel="icon" href="sudoku.png">
+    <link rel="stylesheet" href="sudoku.css">
+    <script src="sudoku.js" defer></script>
+</head>
+<body>
+    <div id="gameOverContainer">
+        <div id="gameOver"></div>
+        <br>
+        <button id="newGame" onclick="generateSudoku()">New Game</button>
+    </div>
+    <div id="pauseContainer">
+        <div>The Game is Paused...</div>
+        <button id="continue" onclick="start()">Continue</button>
+    </div>
+    <div id="h1">Sudoku</div>
+    <div id="h2">[By: ZeroFour]</div><br>
+    <div id="error">0</div><br>
+    <div id="timer">00:00:00</div>
+    <div id="container"></div><br><br>
+    <div id="numbers"></div><br><br>
+    <div id="controls">
+        <button id="newPuzzle" onclick="generateSudoku()">New Puzzle</button>
+        <button id="pause" onclick="pause()">Pause</button>
+        <button id="leftBtn" onclick="easier()"></button>
+        <div id="difficulty">Difficulty</div>
+        <button id="rightBtn" onclick="harder()"></button>
+    </div>
+    
+    <div>
+        <p>
+            This is a test run of a game created by Krizzmyr Ezzekiel Acierto.<br>
+            Ran by HTML, CSS, and JavaScript, this is only meant to hone the programmer skills and expertise towards the aforementioned programming languages.<br>
+            The repository for the game can be found via my GitHub account I will link below, as well as the documents leading up to this project.<br>
+            However, do enjoy the contents of this project.<br>
+            God Bless us all.
+        </p>
+    </div>
+</body>
+</html>

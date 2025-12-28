@@ -1,0 +1,242 @@
+body{
+    background-color: hsl(0, 0%, 43%);
+    text-align: center;
+}
+#h1{
+    font-family: verdana, sans-serif;
+    font-size: 3em;
+}
+#h2{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 0.9em;
+}
+#container{
+    height: 450px;
+    width: 450px;
+    margin: auto;
+    border: black solid 3px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.cell{
+    width: 50px;
+    height: 50px;
+    border: 1px solid hsl(0, 0%, 0%);
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: hsl(0, 0%, 69%);
+    box-sizing: border-box;
+    border-color: hsl(0, 0%, 34%);
+    color:hsl(0, 0%, 11%);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.permanent{
+    background-color: #797979;
+    font-size: 25px;
+    color: black;
+}
+.cell:hover{
+    background-color: hsl(0, 0%, 88%);
+    transition: 0.15s ease;
+}
+.cell:nth-of-type(3n){
+    border-right: black 3px solid;
+}
+.cell:nth-of-type(9n + 1){
+    border-left: black 3px solid;
+}
+.cell:nth-of-type(27n){
+    border-bottom: black 3px solid;
+}
+.cell:nth-of-type(27n -1){
+    border-bottom: black 3px solid;
+}
+.cell:nth-of-type(27n -2){
+    border-bottom: black 3px solid;
+}
+.cell:nth-of-type(27n -3){
+    border-bottom: black 3px solid;
+}
+.cell:nth-of-type(27n-5){
+    border-bottom: black 3px solid;
+}
+.cell:nth-of-type(27n -4){
+    border-bottom: black 3px solid;
+}
+.cell:nth-of-type(27n -6){
+    border-bottom: black 3px solid;
+}
+
+.cell:nth-of-type(27n -7){
+    border-bottom: black 3px solid;
+}
+
+.cell:nth-of-type(27n -8){
+    border-bottom: black 3px solid;
+}
+.cell:nth-of-type(27n){
+    border-bottom: black 3px solid;
+}
+.cell:nth-of-type(1){
+    border-top: black 3px solid;
+}
+.cell:nth-of-type(2){
+    border-top: black 3px solid;
+}
+.cell:nth-of-type(3){
+    border-top: black 3px solid;
+}
+.cell:nth-of-type(5){
+    border-top: black 3px solid;
+}
+.cell:nth-of-type(4){
+    border-top: black 3px solid;
+}
+.cell:nth-of-type(6){
+    border-top: black 3px solid;
+}
+
+.cell:nth-of-type(7){
+    border-top: black 3px solid;
+}
+
+.cell:nth-of-type(8){
+    border-top: black 3px solid;
+}
+.cell:nth-of-type(9){
+    border-top: black 3px solid;
+}
+.incorrect{
+    color: rgb(255, 58, 58);
+}
+#numbers{
+    width: 450px;
+    height: 50px;
+    border: black solid 2px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.number{
+    width: 50px;
+    height: 50px;
+    border: 1px solid hsl(0, 0%, 0%);
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    background-color: hsl(0, 0%, 55%);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    border-color: hsl(0, 0%, 34%);
+}
+.number:hover{
+    color: hsl(0, 0%, 0%);
+    background-color: hsl(0, 0%, 80%);
+    transition: 0.15s ease;
+}
+.number-selected{
+    background-color: rgb(45, 45, 45);
+    color: hsl(0, 0%, 87%);
+}
+#error{
+    color: hsl(0, 0%, 100%);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2em;
+}
+button{
+    border: none;
+    border-radius: 4px;
+    background-color: hsl(0, 0%, 10%);
+    color: hsl(0, 0%, 100%);
+    font-size: 20px;
+    font-weight: bold;
+}
+button:hover{
+    box-shadow: 3px 3px 3px;
+}
+button:active{
+    background-color: hsl(0, 0%, 90%);
+    color: hsl(0, 0%, 0%);
+    font-size: 18px;
+}
+.sameNum{
+    background-color: hsl(189, 100%, 89%);
+}
+#leftBtn{
+    height: 23px;
+    width: 23px;
+    clip-path: polygon(100% 0%, 100% 100%, 0% 50%);
+}
+#rightBtn{
+    height: 23px;
+    width: 23px;
+    clip-path: polygon(0% 0%, 0% 100%, 100% 50%);
+}
+#controls{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#newPuzzle{
+    margin: 10px;
+}
+#difficulty{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 5px;
+    border-radius: 4px;
+    background-color: hsl(0, 0%, 10%);
+    color: hsl(0, 0%, 100%);
+    font-size: 20px;
+    font-weight: bold;
+    padding: 1.6px 5px;
+}
+#gameOverContainer{
+    font-size: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    opacity: 0.8;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    background-color: #929292;
+    top: 0px;
+    left: 0px;
+    z-index: 1000;
+    font-weight: bold;
+}
+#newGame{
+    transform: scale(200%);
+}
+#pause{
+    margin-right: 10px;
+}
+#pauseContainer{
+    font-size: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    background-color: #929292;
+    top: 0px;
+    left: 0px;
+    z-index: 1000;
+    font-weight: bold;
+}
+#timer{
+    font-family: monospace;
+    font-size: 25px;
+
+}
+#continue{
+    transform: scale(200%);
+}
